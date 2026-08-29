@@ -1,0 +1,38 @@
+# ─── Storage ───
+storage/encrypted/*
+storage/temp/*
+!storage/encrypted/.htaccess
+!storage/temp/.htaccess
+
+# ─── Config (contains credentials) ───
+config/database.php
+config/app.php
+
+# ─── Server config ───
+.htaccess
+
+# ─── IDE / Editor ───
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── PHP ───
+*.log
+*.cache
+composer.lock
+vendor/
+.phpunit.result.cache
+
+# ─── OS ───
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ─── Backups ───
+*.bak
+*.backup
+*.sql.bak
